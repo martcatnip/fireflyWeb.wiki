@@ -5,17 +5,77 @@ We chose Firebase because it's readily available (minimal overhead). While relat
 ## Entities
 
 - Schools
-- Teachers
-- Project administrators/coordinators
+- Project Volunteers/Staff (including teachers)
 - Students
 - Books
-- Punch cards
 - Games
+- Punch cards
 - ...
 
 ## Entities/Tables in a relational model
 
-TBD 
+In a thoroughly normalized relational data model, tables can be created as following (time stamps in each table not enumerated). 
+
+### Schools
+
+| Field Name | Data Type |
+|------------|-----------|
+| id         | integer   |
+| name       | string    |
+| city       | string    |
+| province   | string    |
+| createdAt  | timestamp |
+| updatedAt  | timestamp |
+
+### Project Volunteers/Staff
+
+| Field Name  | Data Type |
+|-------------|-----------|
+| id          | integer   |
+| name        | string    |
+| schoolId    | integer   |
+| roles       | string    |
+| secondaryId | string    |
+
+### Students
+
+| Field Name  | Data Type |
+|-------------|-----------|
+| id          | integer   |
+| name        | string    |
+| age         | integer   |
+| schoolId    | integer   |
+| secondaryId | string    |
+
+### Books
+
+| Field Name  | Data Type |
+|-------------|-----------|
+| id          | integer   |
+| title       | string    |
+| isbn        | integer   |
+| coverUrl    | string    |
+
+### Games
+
+| Field Name  | Data Type |
+|-------------|-----------|
+| id          | integer   |
+| hostedBy    | integer   |
+| enteredBy   | integer   |
+| bookId      | integer   |
+
+#### _Pivot table: Games & Participants (Students)_
+
+| Field Name  | Data Type |
+|-------------|-----------|
+| id          | integer   |
+| gameId      | integer   |
+| studentId   | integer   |
+
+### Punch Cards
+
+TBD
 
 ## Entities in a No-SQL database like Firebase
 
