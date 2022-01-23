@@ -22,7 +22,8 @@ In a thoroughly normalized relational data model, tables can be created as follo
 |------------|-----------|
 | id         | integer   |
 | name       | string    |
-| city       | string    |
+| city/ShiXian| string   |
+| County/DiQu| string    |
 | province   | string    |
 | createdAt  | timestamp |
 | updatedAt  | timestamp |
