@@ -22,19 +22,22 @@ In a thoroughly normalized relational data model, tables can be created as follo
 |------------|-----------|
 | id         | integer   |
 | name       | string    |
+| Village/Cun | string   |
+| town/XiangZhen | string |
 | city/ShiXian| string   |
 | County/DiQu| string    |
 | province   | string    |
 | createdAt  | timestamp |
 | updatedAt  | timestamp |
 
-### Project Volunteers/Staff
+### Project Volunteers/Staff/Teachers
 
 | Field Name  | Data Type |
 |-------------|-----------|
 | id          | integer   |
 | name        | string    |
 | schoolId    | integer   |
+| previousSchId | integer |
 | roles       | string    |
 | secondaryId | string    |
 
