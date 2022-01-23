@@ -8,7 +8,7 @@ We chose Firebase because it's readily available (minimal overhead). While relat
 - Project Volunteers/Staff (including teachers)
 - Students
 - Books
-- Games
+- Reading Activities
 - Punch cards
 - ...
 
@@ -56,7 +56,7 @@ In a thoroughly normalized relational data model, tables can be created as follo
 | isbn        | integer   |
 | coverUrl    | string    |
 
-### Games
+### Reading Activities
 
 | Field Name  | Data Type |
 |-------------|-----------|
@@ -64,13 +64,18 @@ In a thoroughly normalized relational data model, tables can be created as follo
 | hostedBy    | integer   |
 | enteredBy   | integer   |
 | bookId      | integer   |
+| type        | string    |
 
-#### _Pivot table: Games & Participants (Students)_
+_type_: `reciting` or `game`
+
+#### _Pivot table: Reading Activity & Participants (Students)_
+
+(Many-to-many relationship between reading activities and students)
 
 | Field Name  | Data Type |
 |-------------|-----------|
 | id          | integer   |
-| gameId      | integer   |
+| activityId  | integer   |
 | studentId   | integer   |
 
 ### Punch Cards
@@ -79,5 +84,111 @@ TBD
 
 ## Entities in a No-SQL database like Firebase
 
-TBD
+### Schools
 
+```
+{
+    "schools": {
+        "1": {
+            "name": "school name",
+            "city": "school city",
+            "province": "school province"
+        },
+        "2": {
+            "name": "school name",
+            ....
+        }
+    }
+}
+```
+
+### Project Volunteers/Staff
+
+```
+{
+    "projectStaff": {
+        "1": {
+            "name": "staff name",
+            "school": "uniquely identifiable school name",
+            "roles": [
+                "role 1, e.g. teacher, volunteer, etc.",
+                "role 2"
+            ],
+            "secondaryId": "in case there are people with same name in the same school"
+        },
+        "2": {
+            "name": "staff name",
+            ....
+        }
+    }
+}
+```
+
+### Students
+
+```
+{
+    "students": {
+        "1": {
+            "name": "student name",
+            "school": "uniquely identifiable school name",
+            "age": "studnet age",
+            "secondaryId": "in case there are people with same name in the same school"
+        },
+        "2": {
+            "name": "student name",
+            ....
+        }
+    }
+}
+```
+
+### Books
+
+```
+{
+    "books": {
+        "1": {
+            "title": "book title",
+            "isbn": "ISBN",
+            "coverUrl": "optional image URL"
+        },
+        "2": {
+            "title": "book title",
+            ....
+        }
+    }
+}
+```
+
+### Reading Activities
+
+```
+{
+    "readingActivities": {
+        "1": {
+            "hostedBy": "unique identifiable name of a teacher/volunteer",
+            "enteredBy": "unique identifiable name of a teacher/volunteer",
+            "book": "unique identifiable name or title of a book",
+            "type": "exact string: either 'game' or 'reciting'",
+            "participants": [
+                "uniquely identifiable student name",
+                "uniquely identifiable student name",
+                ...            
+            ]
+        },
+        "2": {
+            "hostedBy": "unique identifiable name of a teacher/volunteer",
+            ....
+        }
+    }
+}
+```
+
+### Punch Cards
+
+TBD 
+
+---
+
+**WORK IN PROGRESS**
