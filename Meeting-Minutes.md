@@ -1,17 +1,18 @@
 # 会议链接
 https://us06web.zoom.us/j/8316570028?pwd=SVMySHpyRUZCQkY2R3BnY3ZMWDl4dz09 
+晓帆个人会议室
 
 # 每周会议
 ## 1-30-22 浩宇 晓帆
-1. 小打卡记录人工下载上传，不考虑自动抓取
-1. Create read update delete - CRUD process
-1. 浩宇增加了活动列表，按照时间倒序，筛选功能，很有全局感
-1. 晓帆修改了一些data models
-1. 数据输出功能不单独占一个菜单选项
-1. 活动数据输入
-1. 小打卡读入
-1. 下周浩宇加一些 system behavior，就能做出时间估计了。
-1. 下周雯婧做 authentic 
+* 小打卡记录人工下载上传，不考虑自动抓取
+* Create read update delete - CRUD process
+* 浩宇增加了活动列表，按照时间倒序，筛选功能，很有全局感
+* 晓帆修改了一些data models
+* 数据输出功能不单独占一个菜单选项
+* 活动数据输入
+* 小打卡读入
+* 下周浩宇加一些 system behavior，就能做出时间估计了。
+* 下周雯婧做 authentic 
 
 ## 1-23-22 Haoyu, Max, Xiaofan
 * 晓帆需要编辑 Data model。
@@ -23,41 +24,39 @@ https://us06web.zoom.us/j/8316570028?pwd=SVMySHpyRUZCQkY2R3BnY3ZMWDl4dz09
 * 上周手机测试完成，刘杰锋刘庆媛都能成功安装并点开不同页面。
 
 
-1-16-22 雨萌 浩宇 雯靖 晓帆
-浩宇：开始加google account 加Firebase, 加file connection
-今天 check in sample page, 读数据的example page
-写数据还需要再研究一下
-需要有form，需要data
-晓帆找几位老师看android 上安装firefly.apk壳
-切小块大家零碎时间容易做
-雯靖：authentication/User login/register，和data 这部分并行开发
-雨萌：看一下Form，用 UI components 在 Firefly 菜单下面做表单 （Iconicframework.com/docs/components)，
+## 1-16-22 雨萌 浩宇 雯靖 晓帆
+* 浩宇：开始加google account 加Firebase, 加file connection
+* 今天 check in sample page, 读数据的example page
+* 写数据还需要再研究一下
+* 需要有form，需要data
+* 晓帆找几位老师看android 上安装firefly.apk壳
+* 切小块大家零碎时间容易做
+* 雯靖：authentication/User login/register，和data 这部分并行开发
+* 雨萌：看一下Form，用 UI components 在 Firefly 菜单下面做表单 （Iconicframework.com/docs/components)，
 
 
-1-09-22  雯靖 Max 浩宇 晓帆
-浩宇：Max migrated menu and placeholder pages. I'll deploy today
-Menu 少了点，先deploy，再做androi build.
-Github 上加 issues，做task管理，大家有空就认领。
-Max：
-雯靖：先 run branch，可以看到，要把旧版的内容拉过来。
+## 1-09-22  雯靖 Max 浩宇 晓帆
+* 浩宇：Max migrated menu and placeholder pages. I'll deploy today
+* Menu 少了点，先deploy，再做androi build.
+* Github 上加 issues，做task管理，大家有空就认领。
+* Max：
+* 雯靖：先 run branch，可以看到，要把旧版的内容拉过来。
 
-1-02-22
-浩宇开设了入口页面：Firefly-reading-companion-web.web.app 国内各地能打开。
-Firefly.firebase@gmail.com  密码Yhc1234%
+## 1-02-22
+* 浩宇开设了入口页面：Firefly-reading-companion-web.web.app 国内各地能打开。
+* 设立了 firebase 的账号
 
+## 12-19 郭浩宇、Max、黄雯靖、黄晓帆
+* 考虑写 Android app 更好，原因之一是不需要 web hosting。用 cross-platform 的 一个框架 Ionic framework，技术上难易的程度和写 web application 差不多。百分之八九十就是写 React 。后台还是可以连 firebase。Hybrid App
+* 先写 bare bone。拉几个pair sessions。再把已经写的搬进来
+* 电脑Access 需要加上web hosting。非 Android 的 Access 也可以通过 web.
+* Domain name. Web hosting 刚开始先暂时挂到Github
+* 手机UI设计对于我们的数据是否好做？
 
-
-12-19 郭浩宇、Max、黄雯靖、黄晓帆
-考虑写 Android app 更好，原因之一是不需要 web hosting。用 cross-platform 的 一个框架 Ionic framework，技术上难易的程度和写 web application 差不多。百分之八九十就是写 React 。后台还是可以连 firebase。Hybrid App
-先写 bare bone。拉几个pair sessions。再把已经写的搬进来
-电脑Access 需要加上web hosting。非 Android 的 Access 也可以通过 web.
-Domain name. Web hosting 刚开始先暂时挂到Github
-手机UI设计对于我们的数据是否好做？
-
-12-05 郭浩宇、Max、黄晓帆
-上周浩宇和雯婧过了一遍Max的代码，雯婧比较了解了，有希望继续推进
-Max和白雨萌期末太忙，暂停两周，等寒假12/19继续。
-大家都可以参照 Max check  in  的 code 来连接 firebase，但可以用自己的 firebase configuration 改在 code 里，这样大家开发过程中不需要互相依赖别人的帐号。将来 deployment 可以用 github actions 自动改成统一的 firebase config
+## 12-05 郭浩宇、Max、黄晓帆
+* 上周浩宇和雯婧过了一遍Max的代码，雯婧比较了解了，有希望继续推进
+* Max和白雨萌期末太忙，暂停两周，等寒假12/19继续。
+* 大家都可以参照 Max check  in  的 code 来连接 firebase，但可以用自己的 firebase configuration 改在 code 里，这样大家开发过程中不需要互相依赖别人的帐号。将来 deployment 可以用 github actions 自动改成统一的 firebase config
 
 11-14 雯婧
 雯婧下载Max的code，还run 不起来，需要再看看
