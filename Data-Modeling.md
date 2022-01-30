@@ -69,8 +69,11 @@ In a thoroughly normalized relational data model, tables can be created as follo
 | isbn        | integer   |
 | coverUrl    | string    |
 | bookSeries  | string    |
+| readingLevel | string   |
 
 ### Reading Activities
+# HH there can be up to 3 books per reading game. 
+# Do we want to have multiple bookID field?
 
 | Field Name  | Data Type |
 |-------------|-----------|
