@@ -45,9 +45,9 @@ HH?? 教师相关数据包括：今年教的年级，目前阅读级别，在多
 | secondaryId | string    |
 
 ### Students
-# HH 萤火虫体系是跟着教师转而不是学校运作，teacherID 指向带这个学生进入萤火虫的学校教师。
-# 但是学生可能会换老师，常有这个老师不再 current 的情况。
-# 学生在萤火虫的级别可能有两大类，一个是在学生群里的观望入门青铜白银黄金，一个是加入RTL后的预备书童秀才举人等，这种情况是 string 更容易扩张吧？
+HH 萤火虫体系是跟着教师转而不是学校运作，teacherID 指向带这个学生进入萤火虫的学校教师。
+但是学生可能会换老师，常有这个老师不再 current 的情况。
+学生在萤火虫的级别可能有两大类，一个是在学生群里的观望入门青铜白银黄金，一个是加入RTL后的预备书童秀才举人等，这种情况是 string 更容易扩张吧？
 
 | Field Name  | Data Type |
 |-------------|-----------|
@@ -72,8 +72,8 @@ HH?? 教师相关数据包括：今年教的年级，目前阅读级别，在多
 | readingLevel | string   |
 
 ### Reading Activities
-# HH there can be up to 3 books per reading game. 
-# Do we want to have multiple bookID field?
+HH there can be up to 3 books per reading game. 
+Do we want to have multiple bookID field?
 
 | Field Name  | Data Type |
 |-------------|-----------|
