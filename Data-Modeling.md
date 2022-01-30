@@ -31,6 +31,9 @@ In a thoroughly normalized relational data model, tables can be created as follo
 | updatedAt  | timestamp |
 
 ### Project Volunteers/Staff/Teachers
+# HH?? 教师相关数据包括：今年教的年级，目前阅读级别，在多个项目里的职责，每个职责会有不同的相关数据等等。
+# 在目前这个最简单的学生晋级体系里，教师的第一职责是学生在校英语教师，其相关数据包括学校、今年的年级。
+# 然后这些教师也会作为活动老师来带学生做游戏、做阅读讨论等等。
 
 | Field Name  | Data Type |
 |-------------|-----------|
@@ -42,13 +45,19 @@ In a thoroughly normalized relational data model, tables can be created as follo
 | secondaryId | string    |
 
 ### Students
+# HH 萤火虫体系是跟着教师转而不是学校运作，teacherID 指向带这个学生进入萤火虫的学校教师。
+# 但是学生可能会换老师，常有这个老师不再 current 的情况。
+# 学生在萤火虫的级别可能有两大类，一个是在学生群里的观望入门青铜白银黄金，一个是加入RTL后的预备书童秀才举人等，这种情况是 string 更容易扩张吧？
 
 | Field Name  | Data Type |
 |-------------|-----------|
 | id          | integer   |
 | name        | string    |
 | age         | integer   |
-| schoolId    | integer   |
+| schoolGradeinYear | integer |
+| fireFlyLevel | string  |
+| teacherId   | integer   |
+| isTeacherCurrent | Boolean|
 | secondaryId | string    |
 
 ### Books
