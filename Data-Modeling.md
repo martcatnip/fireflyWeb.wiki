@@ -22,10 +22,10 @@ In a thoroughly normalized relational data model, tables can be created as follo
 |------------|-----------|
 | id         | integer   |
 | name       | string    |
-| Village/Cun | string   |
-| town/XiangZhen | string |
-| city/ShiXian| string   |
-| County/DiQu| string    |
+| Village/村 | string   |
+| town/乡镇  | string    |
+| city/市县  | string   |
+| County/地区| string    |
 | province   | string    |
 | createdAt  | timestamp |
 | updatedAt  | timestamp |
