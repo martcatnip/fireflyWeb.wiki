@@ -68,6 +68,7 @@ In a thoroughly normalized relational data model, tables can be created as follo
 | title       | string    |
 | isbn        | integer   |
 | coverUrl    | string    |
+| bookSeries  | string    |
 
 ### Reading Activities
 
