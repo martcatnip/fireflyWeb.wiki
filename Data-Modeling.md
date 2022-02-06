@@ -72,9 +72,9 @@ HH 萤火虫体系是跟着教师转而不是学校运作，teacherID 指向带�
 | bookSeries  | string    |
 | Publisher   | string    |
 | Publish Year | integer  |
-| FireFly Level | string   |
+| FireFly Level | string  |
 | Lexile      | integer   |
-
+| Award       | string    |
 
 ### Reading Activities
 HH there can be up to 3 books per reading game. 
