@@ -11,6 +11,7 @@ https://us06web.zoom.us/j/8316570028?pwd=SVMySHpyRUZCQkY2R3BnY3ZMWDl4dz09
 > * 批量导入数据
 > * 书库事先建立，其他功能引用
 * 今天添加部分数据，来做系统，先做 spreadsheet，包括书库和学校库
+> * https://docs.google.com/spreadsheets/d/1qdBsvl5WLIrPRlT4KhNefPzQZG5gOT9uLimTsIgmTh8/edit?usp=sharing
 * 三月底大部分功能就有了，下周找个时间过一下整个系统。
 
 
