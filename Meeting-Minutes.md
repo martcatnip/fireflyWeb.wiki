@@ -7,7 +7,7 @@ https://us06web.zoom.us/j/8316570028?pwd=SVMySHpyRUZCQkY2R3BnY3ZMWDl4dz09
 * 雯靖：登录 邮箱登陆，用 makeup 邮箱
 * 浩宇购买：Domain name: FireFlyEd.org
 * 浩宇：Added /books page.  This menu item is not visible any more on website but only visible in Android App. (edited) Will add the data writing part in a day or two (thats why it’s hidden from the menu) so that users can try to enter book data, which would be then used while managing activities. (edited) 
-> *  从手机App有
+> *  从手机App进入
 > * 批量导入数据
 > * 书库事先建立，其他功能引用
 * 今天添加部分数据，来做系统，先做 spreadsheet，包括书库和学校库
