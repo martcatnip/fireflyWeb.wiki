@@ -72,7 +72,7 @@ HH 萤火虫体系是跟着教师转而不是学校运作，teacherID 指向带�
 | bookSeries  | string    |
 | Publisher   | string    |
 | Publish Year | integer  |
-| FFLevel     | string   |
+| FireFly Level | string   |
 | Lexile      | integer   |
 
 
