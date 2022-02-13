@@ -5,7 +5,7 @@ https://us06web.zoom.us/j/8316570028?pwd=SVMySHpyRUZCQkY2R3BnY3ZMWDl4dz09
 # 每周会议
 ## 2-13-22  浩宇，Max，晓帆
 * 浩宇正在做本地读数据
-* * 刘杰锋在广东读页面似乎比美国还快
+ * 刘杰锋在广东读页面似乎比美国还快
 * System behavior 和 time line
 * 三月底的规划，先做啥后做啥
 * Max 这两周事情多一些，三月初放春假会有些时间
