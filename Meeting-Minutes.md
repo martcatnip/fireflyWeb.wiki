@@ -3,6 +3,19 @@ https://us06web.zoom.us/j/8316570028?pwd=SVMySHpyRUZCQkY2R3BnY3ZMWDl4dz09
 晓帆个人会议室
 
 # 每周会议
+## 2-13-22  浩宇，Max，晓帆
+* 浩宇正在做本地读数据
+** 刘杰锋在广东读页面似乎比美国还快
+* System behavior 和 time line
+* 三月底的规划，先做啥后做啥
+* Max 这两周事情多一些，三月初放春假会有些时间
+* HH：建立书库
+* 借用现有Library书库
+* 浩宇：WorldCat free API
+* Google Site 建好，能port 到 fireflyEd.org 吗？Yes. Google supports that.
+* 费用
+
+
 ## 2-6-22  浩宇 雯靖 晓帆
 * 雯靖：登录 邮箱登陆，用 makeup 邮箱
 * 浩宇购买：Domain name: FireFlyEd.org
