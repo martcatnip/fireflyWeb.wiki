@@ -3,6 +3,14 @@ https://us06web.zoom.us/j/8316570028?pwd=SVMySHpyRUZCQkY2R3BnY3ZMWDl4dz09
 晓帆个人会议室
 
 # 每周会议
+## 2-20-22  浩宇，晓帆
+* 浩宇完成了二月三月时间表，基本上三月底能上线系统
+* * 网上抓取 图书数据库
+* 晓帆：
+* * 确定Students progress report format - 2/27 Confirmed that the format has not changed.
+* * 建立数据库：学生、教师、学校
+* 雯靖：给前端加了登录和注册的按钮 还在加填账号的popup 然后需要跟后端auth连起来
+
 ## 2-13-22  浩宇，Max，晓帆
 * 浩宇正在做本地读数据
 * * 刘杰锋在广东读页面似乎比美国还快
